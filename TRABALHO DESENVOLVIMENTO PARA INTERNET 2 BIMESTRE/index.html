@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="style.css" rel="stylesheet" type="text/css">
+    <title>Trabalho 2 Bimestre</title>
+</head>
+
+<body>
+
+<header>
+    <h1>Trabalho 2º Bimestre - Desenvolvimento para Internet</h1>
+    <p>Aluno: Gabriel Felipe Fernandes Beato - RA: 60019793</p>
+</header>
+<!-- Exercício 1 - Encontre o Triângulo -->
+<div class="blocosExercicios">
+   <h2>Exercício 1 - Encontre o Triângulo</h2>
+   <div class="inputs">
+     <div class="campo">
+       <label for="inputCampoLadoX">Lado X</label>
+       <input id="inputCampoLadoX" type="number" placeholder="Ex: 10">
+     </div>
+     <div class="campo">
+       <label for="inputCampoLadoY">Lado Y</label>
+       <input id="inputCampoLadoY" type="number" placeholder="Ex: 10">
+     </div>
+     <div class="campo">
+       <label for="inputCampoLadoZ">Lado Z</label>
+       <input id="inputCampoLadoZ" type="number" placeholder="Ex: 10">
+     </div>
+   </div>
+   <button id="buttonCalcularTriangulo">Verificar</button>
+   <h4 id="campoH4ResultadoTriangulo"></h4>
+</div>
+
+<!-- Exercício 2 - Calculadora IMC -->
+<div class="blocosExercicios">
+   <h2>Exercício 2 - Calculadora IMC</h2>
+   <div class="inputs">
+     <div class="campo">
+       <label for="inputCampoPeso">Peso (Kg)</label>
+       <input id="inputCampoPeso" type="number" placeholder="Ex: 50">
+     </div>
+     <div class="campo">
+       <label for="inputCampoAltura">Altura (Mt)</label>
+       <input id="inputCampoAltura" type="number" placeholder="Ex: 1.50">
+     </div>
+   </div>
+   <button id="buttonCalcularIMC">Calcular IMC</button>
+   <h4 id="campoH4ResultadoIMC"></h4>
+</div>
+
+<!-- Exercício 3 - Calculadora de Impostos -->
+ <div class="blocosExercicios">
+    <h2>Exercício 3 - Calculadora de Impostos</h2>
+    <div class="inputs">
+      <div class="campo">
+        <label for="inputCampoAnoCarro">Ano Fabricação Carro</label>
+        <input id="inputCampoAnoCarro" type="number" placeholder="Ex: 1995">
+      </div>
+      <div class="campo">
+        <label for="inputCampoValorCarro">Valor de Tabela (R$)</label>
+        <input id="inputCampoValorCarro" type="number" placeholder="Ex: 30000">
+      </div>
+    </div>
+    <button id="buttonCalcularImposto">Calcular Imposto</button>
+    <h4 id="campoH4ResultadoImposto"></h4>
+</div>
+
+<!-- Exercício 4 - Calculadora de Salários -->
+ <div class="blocosExercicios">
+    <h2>Exercício 4 - Calculadora de Salários</h2>
+    <table class="tabelaInfo">
+      <tr>
+         <th>Código</th>
+         <th>Cargo</th>
+         <th>Aumento</th>
+      </tr>
+      <tr>
+         <td>101</td>
+         <td>Gerente</td>
+         <td>10%</td>
+      </tr>
+      <tr>
+         <td>102</td>
+         <td>Engenheiro</td>
+         <td>20%</td>
+      </tr>
+      <tr>
+         <td>103</td>
+         <td>Técnico</td>
+         <td>30%</td>
+      </tr>
+      <tr>
+         <td>Outro</td>
+         <td>—</td>
+         <td>40%</td>
+      </tr>
+    </table>
+    <div class="inputs">
+      <div class="campo">
+        <label for="inputCampoCodigoCargo">Código Cargo</label>
+        <input id="inputCampoCodigoCargo" type="number" placeholder="Ex: 101">
+      </div>
+      <div class="campo">
+        <label for="inputCampoSalarioAtual">Salário Atual (R$)</label>
+        <input id="inputCampoSalarioAtual" type="number" placeholder="Ex: 3000">
+      </div>
+    </div>
+    <button id="buttonCalcularAumento">Calcular Aumento de Salário</button>
+    <h4 id="campoH4ResultadoAumento"></h4>
+ </div>
+
+<!-- Exercício 5 - Calculadora de Crédito Bancário -->
+ <div class="blocosExercicios">
+    <h2>Exercício 5 - Calculadora de Crédito Bancário</h2>
+    <table class="tabelaInfo">
+      <tr>
+         <th>Saldo Médio</th>
+         <th>Percentual</th>
+      </tr>
+      <tr>
+         <td>De 0 a 200</td>
+         <td>Nenhum crédito</td>
+      </tr>
+      <tr>
+         <td>De 201 a 400</td>
+         <td>20%</td>
+      </tr>
+      <tr>
+         <td>De 401 a 600</td>
+         <td>30%</td>
+      </tr>
+      <tr>
+         <td>Acima de 601</td>
+         <td>40%</td>
+      </tr>
+    </table>
+    <div class="inputs">
+      <div class="campo">
+        <label for="inputCampoSaldoMedio">Saldo Médio (R$)</label>
+        <input id="inputCampoSaldoMedio" type="number" placeholder="Ex: 350">
+      </div>
+    </div>
+    <button id="buttonCalcularCredito">Calcular Crédito</button>
+    <h4 id="campoH4ResultadoCredito"></h4>
+ </div>
+
+<!-- Exercício 6 - Lanchonete -->
+ <div class="blocosExercicios">
+    <h2>Exercício 6 - Lanchonete</h2>
+    <table class="tabelaInfo">
+      <tr>
+         <th>Código</th>
+         <th>Produto</th>
+         <th>Preço</th>
+      </tr>
+      <tr>
+         <td>1</td>
+         <td>Cachorro Quente</td>
+         <td>R$11,00</td>
+      </tr>
+      <tr>
+         <td>2</td>
+         <td>Bauru</td>
+         <td>R$8,50</td>
+      </tr>
+      <tr>
+         <td>3</td>
+         <td>Misto Quente</td>
+         <td>R$8,00</td>
+      </tr>
+      <tr>
+         <td>4</td>
+         <td>Hamburger</td>
+         <td>R$9,00</td>
+      </tr>
+      <tr>
+         <td>5</td>
+         <td>Cheeseburger</td>
+         <td>R$10,00</td>
+      </tr>
+      <tr>
+         <td>6</td>
+         <td>Refrigerante</td>
+         <td>R$4,50</td>
+      </tr>
+    </table>
+    <div class="inputs">
+      <div class="campo">
+        <label for="inputCampoCodigoItem">Código do Item</label>
+        <input id="inputCampoCodigoItem" type="number" placeholder="Ex: 1">
+      </div>
+      <div class="campo">
+        <label for="inputCampoQuantidadeItem">Quantidade</label>
+        <input id="inputCampoQuantidadeItem" type="number" placeholder="Ex: 2">
+      </div>
+    </div>
+    <button id="buttonCalcularLanche">Calcular Valor</button>
+    <h4 id="campoH4ResultadoLanche"></h4>
+ </div>
+
+<!-- Exercício 7 - Sistema de Vendas -->
+ <div class="blocosExercicios">
+    <h2>Exercício 7 - Sistema de Vendas</h2>
+    <table class="tabelaInfo">
+      <tr>
+         <th>Código</th>
+         <th>Condição de Pagamento</th>
+      </tr>
+      <tr>
+         <td>a</td>
+         <td>À vista (dinheiro/cheque) - 10% desconto</td>
+      </tr>
+      <tr>
+         <td>b</td>
+         <td>À vista (cartão de crédito) - 15% desconto</td>
+      </tr>
+      <tr>
+         <td>c</td>
+         <td>Duas vezes sem juros</td>
+      </tr>
+      <tr>
+         <td>d</td>
+         <td>Duas vezes com juros de 10%</td>
+      </tr>
+    </table>
+    <p><b><i>*Digitar a condição conforme está descrito, no caso minúsculo, caso contrário pode haver erro!</i></b></p>
+    <div class="inputs">
+      <div class="campo">
+        <label for="inputCampoPrecoEtiqueta">Preço de Etiqueta (R$)</label>
+        <input id="inputCampoPrecoEtiqueta" type="number" placeholder="Ex: 100">
+      </div>
+      <div class="campo">
+        <label for="inputCampoCondicaoPagamento">Condição de Pagamento (a, b, c ou d)</label>
+        <input id="inputCampoCondicaoPagamento" type="text" placeholder="Ex: a">
+      </div>
+    </div>
+    <button id="buttonCalcularVenda">Calcular Valor a Pagar</button>
+    <h4 id="campoH4ResultadoVenda"></h4>
+ </div>
+
+<!-- Exercício 8 - Sistema de Pagamentos -->
+ <div class="blocosExercicios">
+    <h2>Exercício 8 - Sistema de Pagamentos</h2>
+    <table class="tabelaInfo">
+      <tr>
+         <th>Nível</th>
+         <th>Valor Hora/Aula</th>
+      </tr>
+      <tr>
+         <td>1</td>
+         <td>R$12,00</td>
+      </tr>
+      <tr>
+         <td>2</td>
+         <td>R$17,00</td>
+      </tr>
+      <tr>
+         <td>3</td>
+         <td>R$25,00</td>
+      </tr>
+    </table>
+    <div class="inputs">
+      <div class="campo">
+        <label for="inputCampoNivelProfessor">Nível do Professor</label>
+        <input id="inputCampoNivelProfessor" type="number" placeholder="Ex: 1">
+      </div>
+      <div class="campo">
+        <label for="inputCampoQtdAula">Quantidade de Horas/Aula na Semana</label>
+        <input id="inputCampoQtdAula" type="number" placeholder="Ex: 20">
+      </div>
+    </div>
+    <button id="buttonCalcularSalario">Calcular Salário</button>
+    <h4 id="campoH4ResultadoSalario"></h4>
+ </div>
+
+</body>
+
+<script src="script.js"></script>
+</html>
